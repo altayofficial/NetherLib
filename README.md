@@ -27,4 +27,4 @@ Every player's media shares the one UDP port given to `setUdpPort()`, and libdat
 
 ## Requirements
 
-PHP 8.3 or newer with ext-datachannel, ext-gmp, ext-openssl and ext-sockets.
+PHP 8.1 or newer with ext-datachannel, ext-gmp, ext-openssl and ext-sockets.
